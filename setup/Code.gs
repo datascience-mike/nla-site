@@ -10,7 +10,7 @@
  * (doGet). Change it to your own long random string before deploying, and
  * keep it out of the public repo.
  */
-var SHEET_NAME = 'Applications';
+var SHEET_NAME = 'Agent Applications';
 var READ_KEY = 'CHANGE_ME_TO_A_LONG_RANDOM_STRING';
 var HEADERS = ['Submitted at', 'First name', 'Last name', 'Email', 'Phone',
                'Current occupation', 'OK to text?', 'Page'];
